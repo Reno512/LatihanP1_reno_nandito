@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Latihan P1 - renonandito</string>
+    <string name="student_name">renonandito</string>
+    <string name="student_class">Kelas RPL 5B • Pemrograman Mobile Advanced</string>
+    <string name="target_app_title">Target Belajar &amp; Ide Aplikasi</string>
+    <string name="target_app_idea">Membangun aplikasi mobile berbasis Clean Architecture dengan integrasi Cloud, sinkronisasi real-time, dan dukungan mode offline-first.</string>
+</resources>
