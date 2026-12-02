@@ -130,6 +130,27 @@ fun DashboardP1Screen() {
         ) {
             Text("Uji Klik & Catat ke Logcat ($klikCount)")
         }
+
+        // Kartu Target Belajar & Ide Aplikasi
+        ElevatedCard(
+            shape = RoundedCornerShape(16.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(
+                modifier = Modifier.padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Text(
+                    text = targetTitle,
+                    fontWeight = FontWeight.Bold,
+                    color = themeColor
+                )
+                Text(
+                    text = targetIdea,
+                    fontSize = 13.sp
+                )
+            }
+        }
     }
 }
 
